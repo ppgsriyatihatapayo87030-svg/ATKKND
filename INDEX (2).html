@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flyer Promosi ATKITA — A4 Pastel Maluku (Editable & Canva Ready)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f3f0f7;
+    }
+    .font-display {
+      font-family: 'Fredoka', sans-serif;
+    }
+    /* A4 Aspect Ratio: 210mm x 297mm => 1 : 1.4142 */
+    .a4-preview {
+      aspect-ratio: 297 / 210;
+      box-shadow: 0 25px 60px -15px rgba(76, 62, 102, 0.28);
+    }
+    @media print {
+      body {
+        background: white !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-area {
+        width: 297mm !important;
+        height: 210mm !important;
+        box-shadow: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      @page {
+        size: A4 landscape;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen text-slate-800">
+  <!-- Header Control Bar -->
+  <header class="no-print sticky top-0 z-30 border-b border-purple-100 bg-white/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#A8D8EA] via-[#E2C2FF] to-[#FFCAD4] text-lg font-bold text-slate-800 shadow-sm">
+          A
+        </div>
+        <div>
+          <h1 class="text-base font-bold leading-tight text-slate-900">ATKITA Flyer Studio</h1>
+          <p class="text-xs text-slate-500">A4 Landscape (29,7 × 21 cm) • Simpel &amp; Kekinian • Siap Edit di Canva</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btnDownloadSvg" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#5B8DEF] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:brightness-105 active:scale-95">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+          </svg>
+          Unduh SVG (Edit di Canva)
+        </button>
+        <button id="btnDownloadPng" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#E56B9A] to-[#FF9E80] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:brightness-105 active:scale-95">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+          </svg>
+          Unduh PNG HD (WA/IG)
+        </button>
+        <button id="btnPrint" class="inline-flex items-center gap-2 rounded-xl border border-purple-200 bg-white px-4 py-2 text-xs font-semibold text-purple-700 shadow-sm transition hover:bg-purple-50 active:scale-95">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+          </svg>
+          Cetak / Simpan PDF A4
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-6 lg:grid-cols-12 sm:px-6">
+    <!-- Left Editor Panel (Canva-ready Info Fields) -->
+    <aside class="no-print space-y-5 lg:col-span-4">
+      <div class="rounded-2xl border border-purple-100 bg-white p-5 shadow-sm">
+        <div class="mb-3 flex items-center justify-between">
+          <h2 class="text-sm font-bold text-slate-900">Edit Cepat Informasi Toko</h2>
+          <span class="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">Live Preview</span>
+        </div>
+        <p class="mb-4 text-xs leading-relaxed text-slate-500">
+          Isi data toko Anda di bawah ini sebelum mengunduh <strong>SVG</strong> atau mencetak <strong>PDF</strong>. Tidak ada alamat/nomor fiktif yang dibuat otomatis.
+        </p>
+
+        <div class="space-y-3.5 text-xs">
+          <div>
+            <label class="mb-1 block font-semibold text-slate-700">Alamat Toko</label>
+            <input id="inAlamat" type="text" value="Tehoru, samping Musollah Batako" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-slate-800 outline-none transition focus:border-purple-400 focus:bg-white" />
+          </div>
+          <div>
+            <label class="mb-1 block font-semibold text-slate-700">Nomor WhatsApp</label>
+            <input id="inWa" type="text" value="[08xx-xxxx-xxxx]" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-slate-800 outline-none transition focus:border-purple-400 focus:bg-white" />
+          </div>
+          <div>
+            <label class="mb-1 block font-semibold text-slate-700">Jam Operasional</label>
+            <input id="inJam" type="text" value="[Senin–Sabtu: 08.00 – 20.00 WIT]" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-slate-800 outline-none transition focus:border-purple-400 focus:bg-white" />
+          </div>
+          <div>
+            <label class="mb-1 block font-semibold text-slate-700">Media Sosial</label>
+            <input id="inSosmed" type="text" value="[@atkita.official]" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-slate-800 outline-none transition focus:border-purple-400 focus:bg-white" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Guide to Edit in Canva -->
+      <div class="rounded-2xl border border-pink-100 bg-gradient-to-br from-[#FFF9F2] via-[#FDF6FF] to-[#F0F9FF] p-5 shadow-sm">
+        <h3 class="mb-2 text-sm font-bold text-slate-900">Cara Edit Penuh di Canva</h3>
+        <ol class="space-y-2 text-xs leading-relaxed text-slate-600 list-decimal list-inside">
+          <li>Klik tombol <strong>Unduh SVG (Edit di Canva)</strong> di atas.</li>
+          <li>Buka <strong>Canva</strong> → Buat desain baru ukuran <strong>A4 Landscape (29,7 × 21 cm)</strong>.</li>
+          <li>Unggah file <code>flyer-atkita-landscape.svg</code> ke menu <strong>Unggahan (Uploads)</strong>, lalu klik untuk menaruhnya di kanvas.</li>
+          <li>Semua elemen grafis (logo, kartu produk, warna pastel, &amp; teks) sudah dipisah dalam <em>layer/group</em> sehingga dapat dipindahkan, diganti warnanya, atau diedit di Canva.</li>
+        </ol>
+      </div>
+
+      <!-- Palette Swatches -->
+      <div class="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
+        <h3 class="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Palet Pastel Modern</h3>
+        <div class="grid grid-cols-3 gap-2 text-[11px] font-medium text-slate-700">
+          <div class="flex items-center gap-2 rounded-lg bg-slate-50 p-1.5"><span class="h-4 w-4 rounded-full bg-[#B9E2F5] ring-1 ring-black/5"></span>Baby Blue</div>
+          <div class="flex items-center gap-2 rounded-lg bg-slate-50 p-1.5"><span class="h-4 w-4 rounded-full bg-[#FFD1DC] ring-1 ring-black/5"></span>Soft Pink</div>
+          <div class="flex items-center gap-2 rounded-lg bg-slate-50 p-1.5"><span class="h-4 w-4 rounded-full bg-[#FFF7E8] ring-1 ring-black/5"></span>Cream</div>
+          <div class="flex items-center gap-2 rounded-lg bg-slate-50 p-1.5"><span class="h-4 w-4 rounded-full bg-[#DFD1FF] ring-1 ring-black/5"></span>Lavender</div>
+          <div class="flex items-center gap-2 rounded-lg bg-slate-50 p-1.5"><span class="h-4 w-4 rounded-full bg-[#C8F0DF] ring-1 ring-black/5"></span>Mint Green</div>
+          <div class="flex items-center gap-2 rounded-lg bg-slate-50 p-1.5"><span class="h-4 w-4 rounded-full bg-[#FFDAB9] ring-1 ring-black/5"></span>Peach</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right A4 Landscape Flyer Preview Canvas (Pure Vector SVG for crisp print & Canva layers) -->
+    <section class="flex items-start justify-center lg:col-span-8">
+      <div class="a4-preview print-area w-full max-w-[920px] overflow-hidden rounded-2xl bg-white">
+        <!--
+          ViewBox 1123 x 794 = A4 Landscape ratio at ~96dpi (297mm x 210mm)
+          Desain lebih simpel, bersih, modern, & semua elemen terpisah dalam <g> untuk Canva.
+        -->
+        <svg id="flyerSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 794" width="100%" height="100%">
+          <defs>
+            <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFF9F2" />
+              <stop offset="50%" stop-color="#F7F2FF" />
+              <stop offset="100%" stop-color="#ECF8FF" />
+            </linearGradient>
+            <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#B9E2F5" />
+              <stop offset="50%" stop-color="#DFD1FF" />
+              <stop offset="100%" stop-color="#FFD1DC" />
+            </linearGradient>
+            <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#5B4B7A" flood-opacity="0.1" />
+            </filter>
+          </defs>
+
+          <!-- LAYER 1: BACKGROUND & DEKORASI MINIMALIS -->
+          <g id="layer-background">
+            <rect x="0" y="0" width="1123" height="794" fill="url(#bgGrad)" />
+            <circle cx="95" cy="95" r="145" fill="#FFD1DC" opacity="0.35" />
+            <circle cx="1055" cy="690" r="175" fill="#B9E2F5" opacity="0.38" />
+            <circle cx="960" cy="110" r="110" fill="#C8F0DF" opacity="0.4" />
+            <circle cx="140" cy="700" r="110" fill="#DFD1FF" opacity="0.35" />
+            <!-- Accent thin border -->
+            <rect x="26" y="26" width="1071" height="742" rx="36" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.85" />
+          </g>
+
+          <!-- LAYER 2: KOLOM KIRI (BRANDING, LOGO & SLOGAN) -->
+          <g id="layer-branding" transform="translate(56, 62)">
+            <rect x="0" y="0" width="430" height="500" rx="34" fill="#FFFFFF" filter="url(#softShadow)" />
+            <rect x="12" y="12" width="406" height="476" rx="26" fill="url(#cardGrad)" opacity="0.22" />
+
+            <!-- Mini pill badge -->
+            <rect x="40" y="42" width="236" height="32" rx="16" fill="#FFFFFF" />
+            <text x="158" y="63" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#6B4EA8" letter-spacing="1.2">TOKO ALAT TULIS MODERN</text>
+
+            <!-- Custom Logo ATKITA -->
+            <g id="logo-atkita" transform="translate(40, 100)">
+              <rect x="0" y="0" width="84" height="84" rx="22" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="6" y="6" width="72" height="72" rx="17" fill="#B9E2F5" opacity="0.55" />
+              <path d="M16 56 Q28 48 42 56 Q56 48 68 56 L68 32 Q56 24 42 32 Q28 24 16 32 Z" fill="#FFFFFF" stroke="#46336B" stroke-width="2.5" stroke-linejoin="round" />
+              <line x1="42" y1="32" x2="42" y2="56" stroke="#46336B" stroke-width="2" />
+              <g transform="translate(44,14) rotate(32)">
+                <rect x="0" y="0" width="11" height="34" rx="3" fill="#FF9EB5" stroke="#46336B" stroke-width="2" />
+                <polygon points="0,34 11,34 5.5,44" fill="#FFDAB9" stroke="#46336B" stroke-width="2" />
+                <polygon points="3.5,40 7.5,40 5.5,44" fill="#46336B" />
+              </g>
+            </g>
+
+            <!-- Brand Name -->
+            <text x="40" y="274" font-family="Fredoka, sans-serif" font-size="88" font-weight="700" fill="#46336B" letter-spacing="1">ATK<tspan fill="#E56B9A">I</tspan><tspan fill="#3AA59A">T</tspan><tspan fill="#5B8DEF">A</tspan></text>
+            <text x="42" y="310" font-family="Plus Jakarta Sans, sans-serif" font-size="18.5" font-weight="700" fill="#52436B">Toko Alat Tulis &amp; Perlengkapan Kantor</text>
+
+            <!-- Divider line -->
+            <rect x="42" y="334" width="84" height="5" rx="2.5" fill="#E56B9A" />
+
+            <!-- Slogan -->
+            <text x="42" y="378" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="600" fill="#46336B">“Lengkap, Berkualitas,</text>
+            <text x="42" y="402" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="600" fill="#46336B">dan Bersahabat untuk Semua!”</text>
+
+            <!-- Bottom Promo Pill -->
+            <rect x="40" y="428" width="350" height="42" rx="21" fill="#46336B" />
+            <text x="215" y="454" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="600" fill="#FFF8EE">Sahabat Belajar &amp; Bekerja Anda</text>
+          </g>
+
+          <!-- LAYER 3: KOLOM KANAN (PRODUK SIMPEL & MODERN 2x3 GRID) -->
+          <g id="layer-products" transform="translate(520, 62)">
+            <text x="0" y="32" font-family="Fredoka, sans-serif" font-size="28" font-weight="600" fill="#46336B">Semua Kebutuhan ATK Ada di Sini!</text>
+            <text x="0" y="58" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="500" fill="#685A82">Harga bersahabat • Kualitas terbaik • Belanja praktis</text>
+
+            <!-- Row 1 -->
+            <g transform="translate(0, 86)">
+              <rect width="262" height="118" rx="24" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="18" y="24" width="66" height="70" rx="18" fill="#FFF1F5" />
+              <rect x="34" y="37" width="30" height="44" rx="4" fill="#FF9EB5" stroke="#46336B" stroke-width="2" />
+              <line x1="40" y1="37" x2="40" y2="81" stroke="#46336B" stroke-width="2" />
+              <text x="98" y="52" font-family="Fredoka, sans-serif" font-size="18" font-weight="600" fill="#46336B">Buku &amp; Kertas</text>
+              <text x="98" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">Buku tulis, gambar, HVS,</text>
+              <text x="98" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">kertas warna &amp; karton.</text>
+            </g>
+
+            <g transform="translate(284, 86)">
+              <rect width="262" height="118" rx="24" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="18" y="24" width="66" height="70" rx="18" fill="#EEF8FD" />
+              <rect x="36" y="38" width="11" height="42" rx="3" fill="#7AC7E8" stroke="#46336B" stroke-width="2" />
+              <rect x="53" y="38" width="11" height="36" rx="3" fill="#FFD166" stroke="#46336B" stroke-width="2" />
+              <polygon points="53,74 64,74 58.5,82" fill="#FFDAB9" stroke="#46336B" stroke-width="2" />
+              <text x="98" y="52" font-family="Fredoka, sans-serif" font-size="18" font-weight="600" fill="#46336B">Alat Tulis</text>
+              <text x="98" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">Pulpen, pensil, penghapus,</text>
+              <text x="98" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">penggaris &amp; stabilo.</text>
+            </g>
+
+            <!-- Row 2 -->
+            <g transform="translate(0, 224)">
+              <rect width="262" height="118" rx="24" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="18" y="24" width="66" height="70" rx="18" fill="#F5F0FF" />
+              <rect x="30" y="44" width="11" height="34" rx="3" fill="#A78BFA" stroke="#46336B" stroke-width="1.8" />
+              <rect x="45" y="36" width="11" height="42" rx="3" fill="#63C7A6" stroke="#46336B" stroke-width="1.8" />
+              <rect x="60" y="46" width="11" height="32" rx="3" fill="#FF9EB5" stroke="#46336B" stroke-width="1.8" />
+              <text x="98" y="52" font-family="Fredoka, sans-serif" font-size="18" font-weight="600" fill="#46336B">Warna &amp; Seni</text>
+              <text x="98" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">Spidol, pensil warna,</text>
+              <text x="98" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">&amp; alat kerajinan tangan.</text>
+            </g>
+
+            <g transform="translate(284, 224)">
+              <rect width="262" height="118" rx="24" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="18" y="24" width="66" height="70" rx="18" fill="#EFFBF5" />
+              <rect x="32" y="42" width="38" height="38" rx="10" fill="#63C7A6" stroke="#46336B" stroke-width="2" />
+              <path d="M41 42 C41 32 61 32 61 42" fill="none" stroke="#46336B" stroke-width="2" />
+              <text x="98" y="52" font-family="Fredoka, sans-serif" font-size="18" font-weight="600" fill="#46336B">Tas &amp; Wadah</text>
+              <text x="98" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">Tas sekolah trendy &amp;</text>
+              <text x="98" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">tempat pensil estetik.</text>
+            </g>
+
+            <!-- Row 3 -->
+            <g transform="translate(0, 362)">
+              <rect width="262" height="118" rx="24" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="18" y="24" width="66" height="70" rx="18" fill="#FFF6EC" />
+              <path d="M30 44 H46 L50 50 H72 V78 H30 Z" fill="#FFDAB9" stroke="#46336B" stroke-width="2" stroke-linejoin="round" />
+              <text x="98" y="52" font-family="Fredoka, sans-serif" font-size="18" font-weight="600" fill="#46336B">Arsip &amp; Map</text>
+              <text x="98" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">Map, ordner, &amp;</text>
+              <text x="98" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">perlengkapan administrasi.</text>
+            </g>
+
+            <g transform="translate(284, 362)">
+              <rect width="262" height="118" rx="24" fill="#FFFFFF" filter="url(#softShadow)" />
+              <rect x="18" y="24" width="66" height="70" rx="18" fill="#FFF1F5" />
+              <rect x="36" y="46" width="22" height="32" rx="4" fill="#7AC7E8" stroke="#46336B" stroke-width="2" />
+              <rect x="41" y="34" width="12" height="12" rx="2" fill="#FFD166" stroke="#46336B" stroke-width="2" />
+              <text x="98" y="52" font-family="Fredoka, sans-serif" font-size="18" font-weight="600" fill="#46336B">Alat Kantor</text>
+              <text x="98" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">Lem, gunting, stapler,</text>
+              <text x="98" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#5D5175">&amp; kebutuhan meja kerja.</text>
+            </g>
+          </g>
+
+          <!-- LAYER 4: FOOTER BAR INFORMASI TOKO & QR PLACEHOLDER -->
+          <g id="layer-footer-info" transform="translate(56, 594)">
+            <rect x="0" y="0" width="1010" height="138" rx="28" fill="#FFFFFF" filter="url(#softShadow)" />
+            <rect x="0" y="0" width="16" height="138" rx="8" fill="#E56B9A" />
+
+            <!-- Info Columns -->
+            <g transform="translate(42, 42)" font-family="Plus Jakarta Sans, sans-serif">
+              <text x="0" y="0" font-size="12" font-weight="700" fill="#8B7AA8" letter-spacing="1">ALAMAT TOKO</text>
+              <text x="0" y="28" font-size="17" font-weight="700" fill="#46336B" id="svgAlamat">Tehoru, samping Musollah Batako</text>
+
+              <text x="0" y="60" font-size="13.5" font-weight="600" fill="#52436B">🕒 <tspan id="svgJam">[Senin–Sabtu: 08.00 – 20.00 WIT]</tspan></text>
+            </g>
+
+            <line x1="500" y1="28" x2="500" y2="110" stroke="#EFEAF8" stroke-width="2" />
+
+            <g transform="translate(532, 42)" font-family="Plus Jakarta Sans, sans-serif">
+              <text x="0" y="0" font-size="12" font-weight="700" fill="#8B7AA8" letter-spacing="1">HUBUNGI KAMI</text>
+              <text x="0" y="28" font-size="16" font-weight="700" fill="#46336B">💬 WA: <tspan id="svgWa">[08xx-xxxx-xxxx]</tspan></text>
+              <text x="0" y="58" font-size="14" font-weight="600" fill="#52436B">📱 <tspan id="svgSosmed">[@atkita.official]</tspan></text>
+            </g>
+
+            <!-- QR Code Editable Placeholder Box -->
+            <g transform="translate(882, 16)">
+              <rect x="0" y="0" width="106" height="106" rx="18" fill="#F8F5FF" stroke="#A78BFA" stroke-width="2" stroke-dasharray="6 4" />
+              <text x="53" y="48" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#6B4EA8">RUANG</text>
+              <text x="53" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#6B4EA8">QR CODE</text>
+              <text x="53" y="80" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" fill="#8B7AA8">(Opsional)</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Sync input fields to SVG text nodes for live preview & clean SVG export
+    const bindings = [
+      { input: 'inAlamat', target: 'svgAlamat' },
+      { input: 'inWa', target: 'svgWa' },
+      { input: 'inJam', target: 'svgJam' },
+      { input: 'inSosmed', target: 'svgSosmed' },
+    ];
+
+    bindings.forEach(({ input, target }) => {
+      const inEl = document.getElementById(input);
+      const svgEl = document.getElementById(target);
+      inEl.addEventListener('input', () => {
+        svgEl.textContent = inEl.value || ' ';
+      });
+    });
+
+    // Download pure SVG (editable layers in Canva, Illustrator, Figma, Inkscape)
+    document.getElementById('btnDownloadSvg').addEventListener('click', () => {
+      const svg = document.getElementById('flyerSvg');
+      const serializer = new XMLSerializer();
+      let source = serializer.serializeToString(svg);
+
+      if (!source.match(/^<svg[^>]+xmlns="http\:\/\/www\.w3\.org\/2000\/svg"/)) {
+        source = source.replace(/^<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
+      }
+      source = '<?xml version="1.0" standalone="no"?>\r\n' + source;
+
+      const blob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'flyer-atkita-landscape.svg';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
+    // Download high-resolution PNG (3x A4 Landscape = 3369 x 2382 px)
+    document.getElementById('btnDownloadPng').addEventListener('click', () => {
+      const svg = document.getElementById('flyerSvg');
+      const serializer = new XMLSerializer();
+      const source = serializer.serializeToString(svg);
+      const img = new Image();
+      const svgBlob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(svgBlob);
+
+      img.onload = () => {
+        const scale = 3;
+        const canvas = document.createElement('canvas');
+        canvas.width = 1123 * scale;
+        canvas.height = 794 * scale;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        URL.revokeObjectURL(url);
+
+        const pngUrl = canvas.toDataURL('image/png');
+        const a = document.createElement('a');
+        a.href = pngUrl;
+        a.download = 'flyer-atkita-landscape-hd.png';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      };
+      img.src = url;
+    });
+
+    // Print / Save as A4 Landscape PDF
+    document.getElementById('btnPrint').addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+</body>
+</html>
